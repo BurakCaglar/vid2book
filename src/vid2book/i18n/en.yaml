@@ -1,0 +1,248 @@
+# Interface strings of generated documents. English is the fallback for every language.
+contents: Contents
+sources: Source videos
+published: "published {date}"
+generated: "Generated on {date} with vid2book {version}."
+auto_note: >-
+  This document was generated automatically from the videos listed here. It can
+  contain mistakes; the timestamp links lead to the original explanation.
+previous: Previous
+next: Next
+open_at: "Open the video at {time}"
+skip_to_content: Skip to content
+prerequisites: Before you start
+pitfall: Common mistake
+deep-dive: Deep dive
+supplement: Additional explanation
+questions: Questions
+glossary: Glossary
+concept_map: Concept map
+concept_map_intro: >-
+  How the sections build on each other: what each one needs first, the terms it
+  introduces, and the later sections that use them.
+builds_on: Builds on
+introduces: Introduces
+needed_for: Needed for
+introduced_in: "Introduced in: {section}"
+source_video: Source video
+# Learning blocks
+objectives: Objectives
+summary: Summary
+quiz: Check yourself
+exercise: Exercise
+compare: Comparison
+diagram: Diagram
+stepper: Step by step
+pretest: Do you know this already?
+docs: Documentation named in the video
+correction: Correction
+invalid_block: This block could not be shown
+show_answer: Show answer
+answers: Answers
+gap: "Gap {n}"
+hint: "Hint {n}"
+solution: Solution
+level_easy: Easy
+level_medium: Medium
+level_hard: Hard
+step_of: "Step {n} of {total}"
+correction_error: Error in the source
+correction_outdated: Out of date
+correction_caution: Caution
+correction_conflict: The sources disagree
+correction_claim: The video says
+correction_correct: Correct
+correction_why: Why
+confidence: "Confidence: {level}"
+confidence_high: high
+confidence_medium: medium
+confidence_low: low
+not_verified: Not verified
+as_of: "As of {date}"
+# Pages
+mind_map: Mind map
+references: References
+corrections: Corrections
+corrections_intro: >-
+  Places where the videos are wrong, out of date or disagree with each other. The
+  sections keep what the video says and show the correction next to it.
+description_links: Links in the descriptions
+repositories: Repositories
+named_docs: Documentation named in the videos
+named_docs_intro: >-
+  Documents the speakers mention. The links were added by the AI and have not been
+  checked; open them with care.
+# Interactive site
+site_kicker: Interactive study notes
+appendix: Appendix
+section_n: "Section {n}"
+mark_read: Mark as read
+read_done: Read
+progress: Progress
+progress_text: "{n} / {total} sections read ({pct}%)"
+search: Search
+search_placeholder: Search…
+search_label: Search all sections
+search_found: "Found in {n} sections"
+search_matches: "{n} matches"
+search_none: No results.
+menu: Menu
+theme_dark: Dark theme
+theme_light: Light theme
+legend_title: Kinds of content
+legend_source: Plain and coloured boxes are based on what the presenter said in the video.
+legend_supplement: >-
+  Additional explanations (dashed frame) were added by the AI. They are not
+  from the video and not the presenter's words.
+supplement_note: Added by the AI, not from the video
+copy: Copy
+copied: Copied
+code_expand: "Show all {n} lines"
+code_collapse: Show less
+code_fullscreen: Full screen
+close: Close (Esc)
+expand_all: Expand all
+collapse_all: Collapse all
+mode_label: Reading mode
+mode_short: Short
+mode_normal: Normal
+mode_deep: Deep
+expand: Expand
+collapse: Collapse
+quiz_check: Check
+quiz_correct: Correct!
+quiz_wrong: Not quite. Try another option.
+quiz_wrong_multi: Not quite. Some choices are wrong or missing.
+quiz_partial: "{n} of {total} are right."
+quiz_score: "{n} / {total} correct"
+move_up: Move up
+move_down: Move down
+match_choose: Choose…
+step_prev: Previous step
+step_next: Next step
+steps_show_all: Show all steps
+steps_show_one: Show one step at a time
+player: Video player
+open_original: Open at the source
+local_video_blocked: >-
+  This view cannot play files from your computer. Open the site file in your
+  browser, or run vid2book serve. The video file may also have been moved or
+  deleted.
+local_video_missing: >-
+  Video file not found: {file}. It may have been moved or deleted; the text and
+  screenshots still work.
+local_video_unplayable: >-
+  The browser could not play this video: {file}. It may not support the file
+  format; try opening the file in a video player.
+go_to_section: Go to section
+table_summary: "Table: {columns} ({n} rows)"
+open_write: "Write your answer first (optional)"
+open_assess: "How did you do?"
+open_knew: "I knew it"
+open_not_yet: "Not yet"
+quiz_count_one: "{n} question"
+quiz_count_many: "{n} questions"
+mm_go: "Go to topic →"
+mm_sub_one: "{n} subtopic"
+mm_sub_many: "{n} subtopics"
+mm_term_one: "{n} term"
+mm_term_many: "{n} terms"
+mm_hidden: "{n} hidden"
+# Reader tools (phase 6)
+reading_time: "{n} min read"
+on_this_page: On this page
+page_of: "Page {n} of {total}"
+resume: Continue where you left off
+bookmark_add: Bookmark this place
+bookmark_remove: Remove bookmark
+bookmarks: Bookmarks
+view_settings: Display
+font_size: Text size
+line_width: Line width
+width_narrow: Narrow
+width_normal: Normal
+width_wide: Wide
+layout_label: Sections
+layout_scroll: One page
+layout_paged: "Pages by heading"
+video_label: Video
+video_dock: Side panel
+video_window: Window
+hl_yellow: Yellow highlight
+hl_green: Green highlight
+hl_blue: Blue highlight
+hl_pink: Pink highlight
+hl_strike: Strike through
+hl_note: Note
+hl_card: Make a card
+hl_remove: Remove
+note_label: Your note
+save: Save
+cancel: Cancel
+delete: Delete
+notes: My notes
+notes_intro: >-
+  Highlights, notes, cards and bookmarks are kept in this browser only. Export them
+  to keep a copy or to move them to another browser.
+notes_empty: >-
+  Nothing yet. Select text in a section to highlight it, strike it through or add a
+  note.
+highlights: Highlights and notes
+export_json: Export (JSON)
+export_md: Export (Markdown)
+import_json: Import (JSON)
+import_done: "{n} items imported."
+import_bad: This file is not a vid2book notes export.
+cards: My cards
+card_new: New card
+card_front: Front (question)
+card_back: Back (answer)
+review: Review
+review_intro: >-
+  Questions and terms of the sections you marked as read, questions you missed and
+  your own cards come back here at growing intervals.
+review_due: "{n} to review today"
+review_empty: >-
+  Nothing to review today. Mark a section as read to add its questions and terms.
+review_show: Show answer
+review_again: Again
+review_good: I knew it
+review_done: Done for today.
+review_later: "{n} more on later days"
+review_term: Term
+review_question: Question
+review_card: My card
+shortcuts: Keyboard shortcuts
+key_search: Search
+key_prevnext: Previous / next page or section
+key_bookmark: Bookmark this place
+key_help: Show this list
+key_close: Close a window or panel
+code_tabs: Related code
+drag_reorder: Drag to reorder
+# Validation warning (stage 12)
+validation_failed: Not fully checked
+validation_text: >-
+  The automatic checks found problems in this section that the automatic correction
+  could not fix. Read the points below with care and check them in the video.
+check_contradiction: Contradicts the source
+check_attribution: Not in the source
+check_focus: Off topic or repeated
+check_pattern: Style
+check_format: Format
+check_link: Broken link
+check_timestamp: Invalid timestamp
+check_glossary: Terminology
+check_syntax: Code
+check_unlinked: No source
+library_title: Library
+library_count: "{count} books"
+library_empty: No generated sites yet. Build a book, then run `vid2book serve --all` again.
+library_facts: "{sections} sections · {videos} videos · updated {date} ·"
+subs: Subtitles
+subs_smaller: Smaller subtitles
+subs_larger: Larger subtitles
+subs_up: Move subtitles up
+subs_down: Move subtitles down
+subs_off: Off
+fullscreen: Full screen

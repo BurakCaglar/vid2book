@@ -1,0 +1,107 @@
+[project]
+name = "vid2book"
+version = "0.1.0"
+description = "Turn YouTube videos and playlists into multilingual, interactive technical books."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+authors = [{ name = "vid2book contributors" }]
+keywords = ["youtube", "documentation", "llm", "transcript", "tutorial"]
+classifiers = [
+    "Development Status :: 2 - Pre-Alpha",
+    "Environment :: Console",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Documentation",
+]
+dependencies = [
+    "anthropic>=2.8,<3",
+    "click>=8.5.1",
+    "deno>=2.9.8",
+    "google-genai>=3.1,<4",
+    "keyring>=25.7.0",
+    "markdown-it-py>=4.3",
+    "mdit-py-plugins>=0.7",
+    "openai>=3.49,<4",
+    "platformdirs>=4.14.5",
+    "pydantic>=2.14.3",
+    "pygments>=2.21.0",
+    "pyyaml>=6.0.3",
+    "typer>=0.29.1",
+    "yt-dlp[default]>=2026.10.26",
+]
+
+[project.scripts]
+vid2book = "vid2book.cli.app:main"
+
+[project.optional-dependencies]
+asr = [
+    "faster-whisper>=1.2.1 ; platform_machine != 'arm64' or sys_platform != 'darwin'",
+    "mlx-whisper>=0.4.3 ; platform_machine == 'arm64' and sys_platform == 'darwin'",
+]
+# Syntax check of C# code blocks in the validation stage (Python, JSON and YAML need
+# nothing extra).
+syntax = ["tree-sitter>=0.25", "tree-sitter-c-sharp>=0.23.5"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/vid2book"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "SIM", "C4", "PTH", "RUF", "S", "T20"]
+ignore = [
+    "S101", # assert is fine in tests and for type narrowing
+    "S603", # subprocess calls use fixed argument lists, never a shell
+    "S607", # external tools (ffmpeg) are resolved from PATH by design
+]
+
+[tool.ruff.lint.per-file-ignores]
+"scripts/**" = ["T20"]  # command-line helpers print their result
+"tests/**" = ["S", "T20", "RUF001"]  # tests contain Turkish text on purpose
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+files = ["src", "tests", "scripts"]
+plugins = ["pydantic.mypy"]
+
+[[tool.mypy.overrides]]
+module = [
+    "yt_dlp.*",
+    "mlx_whisper.*",
+    "faster_whisper.*",
+    "ctranslate2.*",
+    "deno.*",
+    "pygments.*",
+]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers -m 'not smoke and not eval'"
+filterwarnings = [
+    # Raised while compiling a third-party module; nothing of ours.
+    "ignore::SyntaxWarning:google.genai.*",
+]
+markers = [
+    "smoke: end-to-end test against a real public video; needs network (run with -m smoke)",
+    "eval: the real evaluation set; needs network and an API key, costs money (run with -m eval)",
+]
+
+[dependency-groups]
+dev = [
+    "mypy>=2.4.1",
+    "pytest>=9.2.0",
+    "ruff>=0.17.4",
+    "types-pyyaml>=6.0.12.20261111",
+]

@@ -1,0 +1,10 @@
+{
+  "wireMagic": "pb3",
+  "events": [
+    {"tStartMs": 0, "dDurationMs": 1500, "id": 1, "wpWinPosId": 1},
+    {"tStartMs": 200, "dDurationMs": 4000, "segs": [{"utf8": "First we install"}, {"utf8": " the widget", "tOffsetMs": 900}]},
+    {"tStartMs": 2500, "dDurationMs": 100, "aAppend": 1, "segs": [{"utf8": "\n"}]},
+    {"tStartMs": 2600, "dDurationMs": 3000, "segs": [{"utf8": "then we call <b>render()</b> &amp; wait"}]},
+    {"tStartMs": 9000, "dDurationMs": 2000, "segs": [{"utf8": "[Music]"}]}
+  ]
+}

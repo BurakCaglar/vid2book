@@ -1,0 +1,13 @@
+{
+  "_type": "playlist",
+  "id": "PLSYNTHETIC",
+  "title": "Synthetic Course",
+  "entries": [
+    {"_type": "url", "id": "SYNTH000001", "title": "Synthetic Tutorial: Building a Widget", "url": "https://www.youtube.com/watch?v=SYNTH000001"},
+    {"_type": "url", "id": "SYNTH000002", "title": "[Private video]", "url": "https://www.youtube.com/watch?v=SYNTH000002"},
+    {"_type": "url", "id": "SYNTH000003", "title": "[Deleted video]", "url": "https://www.youtube.com/watch?v=SYNTH000003"},
+    {"_type": "url", "id": "SYNTH000004", "title": "Synthetic Tutorial: Testing the Widget", "url": "https://www.youtube.com/watch?v=SYNTH000004"},
+    {"_type": "url", "id": "SYNTH000001", "title": "Synthetic Tutorial: Building a Widget", "url": "https://www.youtube.com/watch?v=SYNTH000001"},
+    null
+  ]
+}

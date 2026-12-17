@@ -1,0 +1,248 @@
+contents: İçindekiler
+sources: Kaynak videolar
+published: "yayın tarihi {date}"
+generated: "{date} tarihinde vid2book {version} ile üretildi."
+auto_note: >-
+  Bu doküman burada listelenen videolardan otomatik olarak üretilmiştir. Hata
+  içerebilir; zaman damgası bağlantıları özgün anlatıma götürür.
+previous: Önceki
+next: Sonraki
+open_at: "Videoyu {time} anından aç"
+skip_to_content: İçeriğe geç
+prerequisites: Bundan önce bilmen gerekenler
+pitfall: Sık yapılan hata
+deep-dive: Derinlemesine
+supplement: Ek açıklama
+questions: Sorular
+glossary: Sözlük
+concept_map: Kavram haritası
+concept_map_intro: >-
+  Bölümlerin birbirine nasıl dayandığı: her bölümün önce neyi gerektirdiği,
+  tanıttığı terimler ve bu terimleri kullanan sonraki bölümler.
+builds_on: Dayandığı bölümler
+introduces: Tanıttığı terimler
+needed_for: Kullanan bölümler
+introduced_in: "Tanıtıldığı bölüm: {section}"
+source_video: Kaynak video
+# Öğrenme blokları
+objectives: Hedefler
+summary: Özet
+quiz: Kendini dene
+exercise: Alıştırma
+compare: Karşılaştırma
+diagram: Diyagram
+stepper: Adım adım
+pretest: Bunu zaten biliyor musun?
+docs: Videoda adı geçen belgeler
+correction: Düzeltme
+invalid_block: Bu blok gösterilemedi
+show_answer: Cevabı göster
+answers: Cevaplar
+gap: "Boşluk {n}"
+hint: "İpucu {n}"
+solution: Çözüm
+level_easy: Kolay
+level_medium: Orta
+level_hard: Zor
+step_of: "Adım {n}/{total}"
+correction_error: Kaynakta hata
+correction_outdated: Güncel değil
+correction_caution: Dikkat
+correction_conflict: Kaynaklar çelişiyor
+correction_claim: Videoda
+correction_correct: Doğrusu
+correction_why: Neden
+confidence: "Güven: {level}"
+confidence_high: yüksek
+confidence_medium: orta
+confidence_low: düşük
+not_verified: Doğrulanmadı
+as_of: "{date} itibarıyla"
+# Sayfalar
+mind_map: Zihin haritası
+references: Kaynakça
+corrections: Düzeltmeler
+corrections_intro: >-
+  Videolardaki hatalı, güncelliğini yitirmiş ya da birbiriyle çelişen yerler.
+  Bölümler videonun söylediğini korur ve düzeltmeyi yanında gösterir.
+description_links: Açıklamalardaki bağlantılar
+repositories: Kod depoları
+named_docs: Videolarda adı geçen belgeler
+named_docs_intro: >-
+  Konuşmacıların andığı belgeler. Bağlantıları yapay zekâ ekledi ve denetlenmedi;
+  dikkatle açın.
+# Etkileşimli site
+site_kicker: Etkileşimli ders notu
+appendix: Ek
+section_n: "Bölüm {n}"
+mark_read: Okudum
+read_done: Okundu
+progress: İlerleme
+progress_text: "{n} / {total} bölüm okundu (%{pct})"
+search: Arama
+search_placeholder: Ara…
+search_label: Tüm bölümlerde ara
+search_found: "{n} bölümde bulundu"
+search_matches: "{n} eşleşme"
+search_none: Sonuç yok.
+menu: Menü
+theme_dark: Koyu tema
+theme_light: Açık tema
+legend_title: İçerik türleri
+legend_source: Normal ve renkli kutular, eğitmenin videoda anlattıklarına dayanır.
+legend_supplement: >-
+  Ek açıklamalar (kesikli çerçeve) yapay zekâ tarafından eklenmiştir. Videoda
+  yoktur ve eğitmenin sözü değildir.
+supplement_note: Yapay zekâ eklemesi, videoda yok
+copy: Kopyala
+copied: Kopyalandı
+code_expand: "Tüm {n} satırı göster"
+code_collapse: Daha az göster
+code_fullscreen: Tam ekran
+close: Kapat (Esc)
+expand_all: Hepsini aç
+collapse_all: Hepsini kapat
+mode_label: Okuma modu
+mode_short: Kısa
+mode_normal: Normal
+mode_deep: Derin
+expand: Aç
+collapse: Kapat
+quiz_check: Kontrol et
+quiz_correct: Doğru!
+quiz_wrong: Tam değil. Başka bir seçenek dene.
+quiz_wrong_multi: Tam değil. Bazı seçimler yanlış ya da eksik.
+quiz_partial: "{total} şeyden {n} tanesi doğru."
+quiz_score: "{n} / {total} doğru"
+move_up: Yukarı taşı
+move_down: Aşağı taşı
+match_choose: Seç…
+step_prev: Önceki adım
+step_next: Sonraki adım
+steps_show_all: Tüm adımları göster
+steps_show_one: Adımları tek tek göster
+player: Video oynatıcı
+open_original: Kaynağında aç
+local_video_blocked: >-
+  Bu görünüm bilgisayarındaki dosyaları oynatamıyor. Site dosyasını tarayıcıda aç
+  ya da vid2book serve komutunu çalıştır. Video dosyası taşınmış ya da silinmiş de
+  olabilir.
+local_video_missing: >-
+  Video dosyası bulunamadı: {file}. Taşınmış ya da silinmiş olabilir; metin ve
+  ekran görüntüleri yine okunabilir.
+local_video_unplayable: >-
+  Tarayıcı bu videoyu oynatamadı: {file}. Dosya biçimini desteklemiyor olabilir;
+  dosyayı bir video oynatıcıda açmayı dene.
+go_to_section: Bölüme git
+table_summary: "Tablo: {columns} ({n} satır)"
+open_write: "Önce kendi cevabını yaz (isteğe bağlı)"
+open_assess: "Nasıl gitti?"
+open_knew: "Biliyordum"
+open_not_yet: "Henüz değil"
+quiz_count_one: "{n} soru"
+quiz_count_many: "{n} soru"
+mm_go: "Konuya git →"
+mm_sub_one: "{n} alt başlık"
+mm_sub_many: "{n} alt başlık"
+mm_term_one: "{n} terim"
+mm_term_many: "{n} terim"
+mm_hidden: "{n} gizli"
+# Okuyucu araçları (6. aşama)
+reading_time: "{n} dk okuma"
+on_this_page: Bu sayfada
+page_of: "Sayfa {n}/{total}"
+resume: Kaldığın yerden devam et
+bookmark_add: Buraya yer imi koy
+bookmark_remove: Yer imini kaldır
+bookmarks: Yer imleri
+view_settings: Görünüm
+font_size: Yazı boyutu
+line_width: Satır genişliği
+width_narrow: Dar
+width_normal: Normal
+width_wide: Geniş
+layout_label: Bölümler
+layout_scroll: Tek sayfa
+layout_paged: Başlık başlık sayfalar
+video_label: Video
+video_dock: Yan panel
+video_window: Pencere
+hl_yellow: Sarı vurgu
+hl_green: Yeşil vurgu
+hl_blue: Mavi vurgu
+hl_pink: Pembe vurgu
+hl_strike: Üstünü çiz
+hl_note: Not
+hl_card: Kart yap
+hl_remove: Kaldır
+note_label: Notun
+save: Kaydet
+cancel: Vazgeç
+delete: Sil
+notes: Notlarım
+notes_intro: >-
+  Vurgular, notlar, kartlar ve yer imleri yalnızca bu tarayıcıda saklanır. Bir
+  kopyasını almak ya da başka bir tarayıcıya taşımak için dışa aktar.
+notes_empty: >-
+  Henüz bir şey yok. Bir bölümde metin seçerek vurgulayabilir, üstünü çizebilir ya
+  da not ekleyebilirsin.
+highlights: Vurgular ve notlar
+export_json: Dışa aktar (JSON)
+export_md: Dışa aktar (Markdown)
+import_json: İçe aktar (JSON)
+import_done: "{n} öğe içe aktarıldı."
+import_bad: Bu dosya bir vid2book not dışa aktarımı değil.
+cards: Kartlarım
+card_new: Yeni kart
+card_front: Ön yüz (soru)
+card_back: Arka yüz (cevap)
+review: Tekrar
+review_intro: >-
+  Okudum olarak işaretlediğin bölümlerin soruları ve terimleri, yanlış cevapladığın
+  sorular ve kendi kartların giderek artan aralıklarla burada yeniden karşına çıkar.
+review_due: "Bugün tekrar edilecek: {n}"
+review_empty: >-
+  Bugün tekrar edilecek bir şey yok. Bir bölümü okudum olarak işaretlersen soruları
+  ve terimleri buraya eklenir.
+review_show: Cevabı göster
+review_again: Yine sor
+review_good: Bildim
+review_done: Bugünlük bu kadar.
+review_later: "Sonraki günlerde {n} tane daha"
+review_term: Terim
+review_question: Soru
+review_card: Kartım
+shortcuts: Klavye kısayolları
+key_search: Ara
+key_prevnext: Önceki / sonraki sayfa ya da bölüm
+key_bookmark: Buraya yer imi koy
+key_help: Bu listeyi göster
+key_close: Pencereyi ya da paneli kapat
+code_tabs: İlişkili kod
+drag_reorder: Sürükleyerek sırala
+# Doğrulama uyarısı (aşama 12)
+validation_failed: Tam doğrulanamadı
+validation_text: >-
+  Otomatik denetimler bu bölümde, otomatik düzeltmenin gideremediği sorunlar buldu.
+  Aşağıdaki noktaları dikkatle oku ve videodan kontrol et.
+check_contradiction: Kaynakla çelişiyor
+check_attribution: Kaynakta yok
+check_focus: Konu dışı ya da tekrar
+check_pattern: Üslup
+check_format: Biçim
+check_link: Bozuk bağlantı
+check_timestamp: Geçersiz zaman damgası
+check_glossary: Terim
+check_syntax: Kod
+check_unlinked: Kaynak yok
+library_title: Kitaplık
+library_count: "{count} kitap"
+library_empty: Henüz üretilmiş site yok. Bir kitap oluşturup `vid2book serve --all` komutunu yeniden çalıştırın.
+library_facts: "{sections} bölüm · {videos} video · güncelleme {date} ·"
+subs: Altyazı
+subs_smaller: Altyazıyı küçült
+subs_larger: Altyazıyı büyüt
+subs_up: Altyazıyı yukarı taşı
+subs_down: Altyazıyı aşağı taşı
+subs_off: Kapalı
+fullscreen: Tam ekran

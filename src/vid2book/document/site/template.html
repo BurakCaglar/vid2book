@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="@@LANG@@" dir="@@DIR@@" data-theme="light" data-mode="normal">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>@@TITLE@@</title>
+<script>
+(function(){var d=document.documentElement,t=null,m=null,v={};d.classList.add('js');
+try{t=localStorage.getItem('v2b:theme');m=localStorage.getItem('v2b:mode');v=JSON.parse(localStorage.getItem('v2b:view')||'{}')||{}}catch(e){v={}}
+if(t!=='dark'&&t!=='light'){t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light'}
+d.setAttribute('data-theme',t);d.setAttribute('data-mode',(m==='short'||m==='deep')?m:'normal');
+d.setAttribute('data-fs',/^[0-3]$/.test(v.fs)?v.fs:'1');d.setAttribute('data-width',/^(narrow|wide)$/.test(v.w)?v.w:'normal');d.setAttribute('data-layout',v.layout==='paged'?'paged':'scroll')})();
+</script>
+<style>
+@@CSS@@
+@@CODECSS@@
+</style>
+</head>
+<body>
+<a class="skip" href="#main">@@SKIP@@</a>
+<div id="topbar"><button class="btn" id="menu-btn" type="button" aria-expanded="false" aria-controls="sidebar">☰ @@MENU@@</button><span class="t">@@TITLE@@</span><button class="btn theme-btn" type="button"></button></div>
+<div class="layout">
+<aside id="sidebar">
+<a class="brand" href="#/">@@TITLE@@</a>
+<div class="progress" role="progressbar" aria-label="@@PROGRESS@@" aria-valuemin="0" aria-valuemax="100"><div id="bar"></div></div>
+<div class="progress-label" id="bar-label"></div>
+<input id="search" type="search" placeholder="@@SEARCHPH@@" aria-label="@@SEARCHLABEL@@" autocomplete="off">
+<nav aria-label="@@CONTENTS@@"><ul id="toc">@@TOC@@</ul><ul id="pages">@@PAGES@@</ul><ul id="tools">@@TOOLS@@</ul></nav>
+<div class="side-tools"><button class="btn theme-btn" type="button"></button><button class="btn keys-btn" type="button" aria-label="@@KEYS@@" title="@@KEYS@@">⌨</button></div>
+</aside>
+<main id="main">
+<div id="toolbar" class="toolbar-bar" hidden>
+<div class="modes" role="group" aria-label="@@MODELABEL@@">@@MODES@@</div>
+<div class="fold-tools"><button class="btn" id="expand-all" type="button">@@EXPAND@@</button><button class="btn" id="collapse-all" type="button">@@COLLAPSE@@</button><button class="btn" id="bm-btn" type="button" aria-pressed="false" aria-label="@@BOOKMARK@@" title="@@BOOKMARK@@">🔖</button><button class="btn" id="view-btn" type="button" aria-expanded="false" aria-controls="view-pop">Aa <span class="view-label">@@VIEW@@</span></button></div>
+<div id="view-pop" class="pop" hidden></div>
+</div>
+<article class="view home" id="v-home">
+<p class="kicker">@@KICKER@@</p>
+<h1>@@TITLE@@</h1>
+<div class="progress"><div id="home-bar"></div></div>
+<div class="progress-label" id="home-label"></div>
+<div id="home-extra"></div>
+<div class="cards">@@CARDS@@</div>
+@@LEGEND@@
+<h2>@@SOURCES@@ (@@NSOURCES@@)</h2>
+<ol class="videos">@@SOURCELIST@@</ol>
+<footer class="page-foot">@@HOMEFOOT@@</footer>
+</article>
+<article class="view results" id="v-search" hidden></article>
+@@ARTICLES@@
+<nav class="sec-foot" id="foot" hidden>
+<button class="btn" id="prev" type="button">@@PREV@@</button>
+<span id="page-count" aria-live="polite"></span>
+<button class="btn" id="next" type="button">@@NEXT@@</button>
+</nav>
+</main>
+</div>
+<div id="modal" hidden role="dialog" aria-modal="true" aria-label="@@PLAYER@@">
+<div class="modal-box"><div class="frame" id="frame"></div>
+<div class="modal-bar"><a id="player-link" href="#" target="_blank" rel="noopener noreferrer">@@ORIGINAL@@</a><span class="modal-actions"><span class="subs-ctl" id="subs-ctl" role="group" aria-label="@@SUBS@@" hidden><select id="subs-lang" aria-label="@@SUBS@@" title="@@SUBS@@"></select><button class="btn" id="subs-smaller" type="button" title="@@SUBSSMALLER@@" aria-label="@@SUBSSMALLER@@">A−</button><button class="btn" id="subs-larger" type="button" title="@@SUBSLARGER@@" aria-label="@@SUBSLARGER@@">A+</button><button class="btn" id="subs-up" type="button" title="@@SUBSUP@@" aria-label="@@SUBSUP@@">↑</button><button class="btn" id="subs-down" type="button" title="@@SUBSDOWN@@" aria-label="@@SUBSDOWN@@">↓</button><button class="btn" id="subs-full" type="button" title="@@FULLSCREEN@@" aria-label="@@FULLSCREEN@@" hidden>⛶</button></span><button class="btn" id="modal-close" type="button">@@CLOSE@@</button></span></div></div>
+</div>
+<div id="codeview" hidden role="dialog" aria-modal="true" aria-label="@@CODEVIEW@@">
+<div class="codeview-box"><button class="btn" id="codeview-close" type="button">@@CLOSE@@</button><div id="codeview-body"></div></div>
+</div>
+<div id="hl-pop" class="hl-pop" hidden role="toolbar"></div>
+<dialog id="dlg"></dialog>
+<script type="application/json" id="data">@@DATA@@</script>
+<script>
+@@JS@@
+</script>
+</body>
+</html>

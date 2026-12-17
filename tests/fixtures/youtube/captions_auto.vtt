@@ -1,0 +1,23 @@
+WEBVTT
+Kind: captions
+Language: en
+
+00:00:00.200 --> 00:00:02.600 align:start position:0%
+ 
+first<00:00:00.600><c> we</c><00:00:00.900><c> install</c>
+
+00:00:02.600 --> 00:00:02.610 align:start position:0%
+first we install
+
+
+00:00:02.610 --> 00:00:05.000 align:start position:0%
+first we install
+the<00:00:03.000><c> widget</c>
+
+00:00:05.000 --> 00:00:05.010 align:start position:0%
+the widget
+
+
+00:00:05.010 --> 00:00:08.000 align:start position:0%
+the widget
+then render

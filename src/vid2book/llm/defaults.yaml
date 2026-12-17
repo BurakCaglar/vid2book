@@ -1,0 +1,28 @@
+# Default model for each role, per provider. Code never names a model; it asks for a
+# role, and `provider.roles` in the user config or project.yaml overrides these.
+#
+#   cheap   high-volume, simple work (transcript term correction)
+#   vision  reading frames (used from phase 7 on)
+#   strong  knowledge units, outline, writing
+#
+# Checked against the providers' documentation on 2026-11-11. None has been
+# exercised with a real call yet (DECISIONS.md, D20 and D35).
+
+anthropic:
+  cheap: claude-haiku-5-5
+  vision: claude-sonnet-5-5
+  strong: claude-opus-5-5
+
+openai:
+  cheap: gpt-6-luna
+  vision: gpt-6.1-terra
+  strong: gpt-6.1-sol
+
+gemini:
+  cheap: gemini-3.5-flash-lite
+  vision: gemini-3.8-flash
+  # `strong` is deliberately unset: the documentation lists two Gemini 4 models and
+  # did not make clear which one fits. Set `provider.roles.strong` yourself.
+
+# A local server has no default models; set every role you use.
+openai-compatible: {}

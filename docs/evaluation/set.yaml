@@ -1,0 +1,10 @@
+# The real evaluation set (spec section 14), run by hand with `uv run pytest -m eval`.
+# Short public videos under a reuse-friendly license; only their URLs live here.
+# Keep the set fixed so runs stay comparable; when it changes, rename `name`.
+name: real-v1
+videos:
+  # A short Creative Commons (CC BY) programming lesson (also the smoke test's video).
+  - https://www.youtube.com/watch?v=qJGSjAldocE
+# Settings for the run, on top of the defaults.
+settings:
+  pedagogy: standard

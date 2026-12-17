@@ -1,0 +1,38 @@
+# Phrases the style guide (prompts/style_guide.md) rules out, per document language.
+# Matched case-insensitively in prose (not in code), at the start of a word. A trailing
+# `*` also matches suffixes ("eğitmen*" matches "eğitmenin"); otherwise the phrase must
+# end at a word boundary. Keep the lists short and unambiguous: a match fails the section.
+
+en:
+  # Mentioning the source instead of stating the knowledge.
+  - in this video
+  - in the video
+  - in this tutorial
+  - the instructor
+  - the speaker
+  - the presenter
+  - as we saw earlier
+  - as we have seen
+  # Filler.
+  - in conclusion
+  - to sum up
+  - to summarize
+  - it is worth noting
+  - it's worth noting
+  - as mentioned
+  - in this section we will
+
+tr:
+  - bu videoda
+  - videoda
+  - videodaki
+  - eğitmen*
+  - konuşmacı*
+  - anlatıcı*
+  - daha önce gördüğümüz gibi
+  - gördüğümüz gibi
+  - sonuç olarak
+  - özetlemek gerekirse
+  - belirtmekte fayda var
+  - belirtildiği gibi
+  - bu bölümde göreceğiz

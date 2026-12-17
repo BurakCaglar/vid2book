@@ -1,0 +1,38 @@
+# Generated documents, downloaded media and caches are never committed.
+# Anchored to the repository root so they cannot hide source packages of the same name.
+/workspace/
+/out/
+.cache/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Downloaded or extracted media
+*.mp4
+*.mkv
+*.webm
+*.m4a
+*.mp3
+*.opus
+*.wav
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+/build/
+/dist/
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
