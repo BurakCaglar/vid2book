@@ -194,7 +194,7 @@ def _check_provider(settings: Settings) -> Check:
             "LLM provider",
             "warn",
             f"{provider}: {where}; no model for: {', '.join(missing)}",
-            "Set `provider.roles.<role>` in the user config (see README, Models).",
+            "Set `provider.roles.<role>` in the user config (see docs/troubleshooting.md).",
         )
     return Check("LLM provider", "ok", f"{provider}: {where}; {models}")
 

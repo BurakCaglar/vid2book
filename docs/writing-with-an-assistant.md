@@ -19,18 +19,20 @@ uv sync --extra asr --extra syntax
 Open the folder in your assistant and say what you want, for example:
 
 > Read docs/writing-with-an-assistant.md and make a book from
-> https://www.youtube.com/playlist?list=... in English, for an intermediate developer.
-> Show me the outline before you write the sections.
+> https://www.youtube.com/playlist?list=... for a beginner. Show me the outline before
+> you write the sections.
 
-> Make a book from the videos in ~/Courses/my-course (spoken in English), written
-> in Turkish, at senior level and concise.
+> Make a book from the videos in ~/Courses/my-course (spoken in English), written in
+> Spanish, at an advanced level and concise.
 
 Later, in the same folder: "Section 3 is too dense, rewrite it more simply" or "Add an
-exercise to the section on caching, then export again".
+exercise to the last section, then export again".
 
 ## For the assistant
 
-Follow these steps in order. `<project>` is the project's folder name.
+Follow these steps in order. `<project>` is the project's folder name. If the user
+names no language, leave out `--lang` and write in the language of the videos. If the
+subject is not software, the same steps apply; use code blocks only where they fit.
 
 ### 1. Get the transcripts
 

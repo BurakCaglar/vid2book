@@ -1,13 +1,23 @@
 [project]
 name = "vid2book"
 version = "0.1.0"
-description = "Turn YouTube videos and playlists into multilingual, interactive technical books."
+description = "Turn videos, playlists and courses into interactive books with quizzes, diagrams and timestamp links."
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
 requires-python = ">=3.12"
 authors = [{ name = "vid2book contributors" }]
-keywords = ["youtube", "documentation", "llm", "transcript", "tutorial"]
+keywords = [
+    "youtube",
+    "video-to-text",
+    "transcript",
+    "whisper",
+    "ebook",
+    "study-notes",
+    "e-learning",
+    "quiz",
+    "llm",
+]
 classifiers = [
     "Development Status :: 2 - Pre-Alpha",
     "Environment :: Console",

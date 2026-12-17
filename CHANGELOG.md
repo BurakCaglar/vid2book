@@ -13,8 +13,11 @@ All notable changes to this project are recorded here, one entry per delivery ph
 
 ### Changed
 
-- The README is rewritten for new users: both ways of writing a book, examples and the
-  current limits. Internal handoff notes are removed.
+- The README is rewritten for new users: a quick start, both ways of writing a book and
+  an example made from a Creative Commons video. Internal handoff notes are removed.
+- The README and the descriptions present vid2book as a tool for explanatory videos in
+  general, not only for programming. The prompts are still written for software
+  tutorials.
 - The GitHub Actions workflow is removed; the checks run locally before each commit.
 
 ### Fixed

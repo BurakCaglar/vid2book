@@ -55,7 +55,7 @@ WORKSPACE_ENV = "VID2BOOK_WORKSPACE"
 
 app = typer.Typer(
     name="vid2book",
-    help="Turn YouTube videos and playlists into multilingual, interactive technical books.",
+    help="Turn videos, playlists and courses into interactive books.",
     no_args_is_help=True,
     add_completion=False,
 )
